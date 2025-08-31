@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Compliance Dashboard</title>
+</head>
+<body>
+  <h1>Compliance Scan Report</h1>
+  <table border="1">
+    <tr><th>Control</th><th>Finding</th><th>Expected</th></tr>
+    {% for row in data %}
+    <tr>
+      <td>{{ row.Control }}</td>
+      <td>{{ row.Finding }}</td>
+      <td>{{ row.Expected }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
